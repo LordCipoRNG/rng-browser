@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.8",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.8-win64.exe",
-    "sha256": "35E84A594BB635A9B69C813C4C692986F5706DEA5D61A3DE03973A952A7F8843",
-    "notes": "Aviso automático de versiones nuevas."
+    "version": "0.3.9",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.9-win64.exe",
+    "sha256": "15EBA049F13968B1EDADD20E92370457846938637C8907614139173BB910A21B",
+    "notes": "Nuevo: importar datos de otro navegador (Chrome, Edge, Brave, Opera, Firefox, Waterfox…)."
   },
   "android": {
     "version": "0.1.6",

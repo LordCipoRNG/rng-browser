@@ -3,9 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.8 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.8-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.9 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.9-win64.exe)** — no necesita administrador.
 
-SHA-256: `35E84A594BB635A9B69C813C4C692986F5706DEA5D61A3DE03973A952A7F8843`
+¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
+
+SHA-256: `15EBA049F13968B1EDADD20E92370457846938637C8907614139173BB910A21B`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.1.6 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.6.apk)**
