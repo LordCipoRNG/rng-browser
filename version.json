@@ -1,0 +1,15 @@
+{
+  "desktop": {
+    "version": "0.3.8",
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/pc-0.3.8/RNG-Browser-Setup-0.3.8-win64.exe",
+    "sha256": "35E84A594BB635A9B69C813C4C692986F5706DEA5D61A3DE03973A952A7F8843",
+    "notes": "Aviso automático de versiones nuevas."
+  },
+  "android": {
+    "version": "0.1.2",
+    "versionCode": 3,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.1.2/RNG-Browser-Android-0.1.2.apk",
+    "sha256": "7DF2132A8C560A9E01682E71F9F661CFDA206FFC70AE66ABDB5F6322D6EF8B86",
+    "notes": "Modo vídeo tipo Quetta, controles en pantalla completa y aviso de actualizaciones."
+  }
+}
