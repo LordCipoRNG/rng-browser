@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>RNG Browser · Novedades</title>
+  <subtitle>Mejoras de cada versión de RNG Browser para Windows y Android</subtitle>
+  <id>https://github.com/LordCipoRNG/rng-browser</id>
+  <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
+  <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
+  <updated>2026-12-09T00:35:00+01:00</updated>
+  <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Windows 0.3.11 · Ventana flotante</title>
+    <id>rng-browser:windows:0.3.11</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.11-win64.exe"/>
+    <updated>2026-12-09T00:35:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Ventana flotante:&lt;/b&gt; saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta que queda siempre por encima de los demás programas. Solo muestra la página, con una franja para moverla, ↩ para devolverla a la ventana principal y ✕ para cerrarla. Se abre con Ctrl+Alt+F, desde el menú de la pestaña (clic derecho) o con el botón «Ventana flotante» del menú ».&lt;/li&gt;
+&lt;li&gt;RNG Browser abre siempre su propio perfil, también desde el icono fijado en la barra de tareas.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Android 0.1.8 · Bloqueador de anuncios</title>
+    <id>rng-browser:android:0.1.8</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.8.apk"/>
+    <updated>2026-12-09T00:35:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;uBlock Origin integrado:&lt;/b&gt; quita anuncios, ventanas emergentes y banners superpuestos. Se instala solo al abrir la app, funciona también en pestañas privadas y se actualiza cada día.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Windows 0.3.10 · Aviso de actualización en el menú</title>
+    <id>rng-browser:windows:0.3.10</id>
+    <updated>2026-12-08T23:50:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Cuando hay una versión nueva, el botón del menú (≡) lleva el indicador de actualización y arriba del menú aparece «Actualizar RNG Browser a …».&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Windows 0.3.9 · Importar datos de otro navegador</title>
+    <id>rng-browser:windows:0.3.9</id>
+    <updated>2026-12-08T20:00:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Importa marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox: botón «Importar datos» en el menú » y aviso la primera vez.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Android 0.1.7 · Pantalla de pestañas nueva</title>
+    <id>rng-browser:android:0.1.7</id>
+    <updated>2026-12-08T20:00:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Pantalla de pestañas con vista previa (cuadrícula o lista), pestañas privadas, borrar datos y cerrar todas.&lt;/li&gt;
+&lt;li&gt;Sin traducción automática de páginas.&lt;/li&gt;
+&lt;li&gt;Modo vídeo: controles automáticos sobre cada vídeo; en pantalla completa, toca a la izquierda −10 s, en el centro pausa y a la derecha +10 s.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+</feed>
