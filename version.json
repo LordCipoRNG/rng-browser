@@ -6,10 +6,10 @@
     "notes": "Nuevo: importar datos de otro navegador (Chrome, Edge, Brave, Opera, Firefox, Waterfox…)."
   },
   "android": {
-    "version": "0.1.6",
-    "versionCode": 7,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.6.apk",
-    "sha256": "8CCCEF5EE312765336D2801A66909CAC571981CF5C2BB2104CBAFAD3771BC67C",
-    "notes": "Modo vídeo automático: los controles RNG aparecen solos encima de cada vídeo."
+    "version": "0.1.7",
+    "versionCode": 8,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.7.apk",
+    "sha256": "69CA73D2623A4337D76103FDA5556ACFC27884A018AB2DEA3F098858801B84C0",
+    "notes": "Nueva pantalla de pestañas con vista previa, pestañas privadas y borrar datos; sin traducción automática."
   }
 }
