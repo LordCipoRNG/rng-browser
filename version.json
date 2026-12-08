@@ -1,15 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.10",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.10-win64.exe",
-    "sha256": "50FBC4768EF7DBFEEFE5BA5BFDCA08FA6B62F8F4A036B38260491B923292EA2C",
-    "notes": "Aviso de actualización en el menú y RNG Browser abre siempre su propio perfil (también desde la barra de tareas)."
+    "version": "0.3.11",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.11-win64.exe",
+    "sha256": "23D1AC59F92B08BDBA34E54BBBE1E6EC7229B3483B9C173D8CACD4B68FF27D03",
+    "notes": "Nuevo: ventana flotante siempre visible para leer un PDF o cualquier página (Ctrl+Alt+F). Aviso de actualización en el menú y perfil propio siempre."
   },
   "android": {
-    "version": "0.1.7",
-    "versionCode": 8,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.7.apk",
-    "sha256": "69CA73D2623A4337D76103FDA5556ACFC27884A018AB2DEA3F098858801B84C0",
-    "notes": "Nueva pantalla de pestañas con vista previa, pestañas privadas y borrar datos; sin traducción automática."
-  }
+    "version": "0.1.8",
+    "versionCode": 9,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.8.apk",
+    "sha256": "B2EAA2E428423FC4BFCEA2D485380694208FD9D41BADF86C2E158A1FF5AB945D",
+    "notes": "Nuevo: bloqueador de anuncios uBlock Origin integrado (también en pestañas privadas)."
+  },
+  "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
