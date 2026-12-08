@@ -6,10 +6,10 @@
     "notes": "Aviso automático de versiones nuevas."
   },
   "android": {
-    "version": "0.1.5",
-    "versionCode": 6,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.5.apk",
-    "sha256": "9ABAAF83E92DB927D0CC40BAFED40C13FF5584ED73834F42F1F45DBCBE43B261",
-    "notes": "Modo vídeo: iconos nuevos y los segundos al avanzar o retroceder se muestran a cada lado."
+    "version": "0.1.6",
+    "versionCode": 7,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.6.apk",
+    "sha256": "8CCCEF5EE312765336D2801A66909CAC571981CF5C2BB2104CBAFAD3771BC67C",
+    "notes": "Modo vídeo automático: los controles RNG aparecen solos encima de cada vídeo."
   }
 }
