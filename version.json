@@ -6,10 +6,10 @@
     "notes": "Aviso automático de versiones nuevas."
   },
   "android": {
-    "version": "0.1.2",
-    "versionCode": 3,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.2.apk",
-    "sha256": "7DF2132A8C560A9E01682E71F9F661CFDA206FFC70AE66ABDB5F6322D6EF8B86",
-    "notes": "Modo vídeo tipo Quetta, controles en pantalla completa y aviso de actualizaciones."
+    "version": "0.1.3",
+    "versionCode": 4,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.3.apk",
+    "sha256": "D494837060F37A64C98464166888987D24CE8C1326B6D1EC455DF5CEA811F840",
+    "notes": "Pantalla completa: toca a la izquierda para -10 s, en el centro para pausar y a la derecha para +10 s."
   }
 }
