@@ -6,11 +6,11 @@
     "notes": "Se quita la sincronización con el móvil."
   },
   "android": {
-    "version": "0.2.1",
-    "versionCode": 13,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.1.apk",
-    "sha256": "7E2B599855F7FF32A733BD90590DB6A0DC208F45A575EEBF0F9C344A16206F97",
-    "notes": "Favoritos, historial y ajustes, VPN, sonido en segundo plano, descargar vídeos, modo lectura, escáner QR y MODO PORNO con huella."
+    "version": "0.2.3",
+    "versionCode": 15,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.3.apk",
+    "sha256": "22FB7AC7B07A1D41D43D1A5825051869A65910CC7FA4920A91A70FAAF87E5F6C",
+    "notes": "Nuevo: modo Hackerman con estilo terminal (antes MODO PORNO). Además: favoritos, historial, VPN, sonido en segundo plano, descargar vídeos, modo lectura y escáner QR."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }

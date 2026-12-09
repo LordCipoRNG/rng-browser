@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.1 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.1.apk)**
+**[Descargar RNG Browser 0.2.3 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.3.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,12 +20,12 @@ SHA-256: `87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `7E2B599855F7FF32A733BD90590DB6A0DC208F45A575EEBF0F9C344A16206F97`
+SHA-256: `22FB7AC7B07A1D41D43D1A5825051869A65910CC7FA4920A91A70FAAF87E5F6C`
 
 ## Novedades
-- **Android 0.2.1:** favoritos, historial y ajustes; VPN; sonido en segundo plano; MODO PORNO con huella; utilidades (descargar vídeo, lectura, zoom, QR).
+- **Android 0.2.3:** favoritos, historial y ajustes; VPN; sonido en segundo plano; modo Hackerman con huella; utilidades (descargar vídeo, lectura, zoom, QR).
 - **Windows 0.3.13 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
-- **Android 0.2.1 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
+- **Android 0.2.3 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
 - **Windows 0.3.10 — Aviso en el menú:** el menú (≡) indica cuándo hay una versión nueva y permite actualizar desde ahí.
 - **Windows 0.3.9 — Importar datos** de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox.
 - **Android 0.1.7 — Pantalla de pestañas** con vista previa, pestañas privadas y borrar datos.
