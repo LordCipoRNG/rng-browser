@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.15",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.15-win64.exe",
-    "sha256": "29FF681498A72E9C707D9843805180C268D734C8553FED5698F6F187C68B5CE6",
-    "notes": "Las sesiones de las webs ya no se cierran al actualizar o reiniciar el navegador."
+    "version": "0.3.16",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe",
+    "sha256": "8A22DCEDE81DA9EBD2F867AE5B024A7F8A8A0A98CAF2F55A8FB4DA7992091894",
+    "notes": "Nuevo RNG Gamer en la barra lateral (juegos gratis, estrenos, ofertas y noticias). DNS de salida a elegir en el escudo. JavaScript activado por defecto."
   },
   "android": {
-    "version": "0.2.8",
-    "versionCode": 20,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.8.apk",
-    "sha256": "FFD1F4D0E637246ED698D85E6376D4A0E4B7B5009B26A180FDE30A66E1D7C531",
-    "notes": "Las sesiones ya no se cierran al actualizar. Modo oscuro forzado. Controles de vídeo RNG solo en pantalla completa (botón «RNG»). Accesos de inicio editables. Desliza una pestaña a la izquierda para cerrarla."
+    "version": "0.2.9",
+    "versionCode": 21,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk",
+    "sha256": "768034109E33477F774B77F646B842BB7B62B21046041275A0ADC4B02F62CD69",
+    "notes": "Nuevo RNG Gamer en Utilidades. Buscar en la página con barra (3 de 12, anterior y siguiente) y versión de escritorio, ahora en Utilidades."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
