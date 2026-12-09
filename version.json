@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.16",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe",
-    "sha256": "8A22DCEDE81DA9EBD2F867AE5B024A7F8A8A0A98CAF2F55A8FB4DA7992091894",
-    "notes": "Nuevo RNG Gamer en la barra lateral (juegos gratis, estrenos, ofertas y noticias). DNS de salida a elegir en el escudo. JavaScript activado por defecto."
+    "version": "0.3.17",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe",
+    "sha256": "7F2D02001D5C59E017FBE64CCFFABBDAF56C37CA555EEE7128617CF8A3EAD4E8",
+    "notes": "Botón «Comprobar actualizaciones» en el menú. Fechas de lanzamiento en RNG Gamer. Ayuda con todos los atajos de teclado."
   },
   "android": {
-    "version": "0.2.9",
-    "versionCode": 21,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk",
-    "sha256": "768034109E33477F774B77F646B842BB7B62B21046041275A0ADC4B02F62CD69",
-    "notes": "Nuevo RNG Gamer en Utilidades. Buscar en la página con barra (3 de 12, anterior y siguiente) y versión de escritorio, ahora en Utilidades."
+    "version": "0.2.10",
+    "versionCode": 22,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk",
+    "sha256": "3152A7823A3F5A1FF7A54B14337945B22C3E53B55C837E52F4ABC884C59D65B3",
+    "notes": "«Comprobar actualizaciones» en Utilidades. Fechas de lanzamiento en RNG Gamer."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }

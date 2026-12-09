@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.16 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.17 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `8A22DCEDE81DA9EBD2F867AE5B024A7F8A8A0A98CAF2F55A8FB4DA7992091894`
+SHA-256: `7F2D02001D5C59E017FBE64CCFFABBDAF56C37CA555EEE7128617CF8A3EAD4E8`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.9 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk)**
+**[Descargar RNG Browser 0.2.10 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,18 +20,20 @@ SHA-256: `8A22DCEDE81DA9EBD2F867AE5B024A7F8A8A0A98CAF2F55A8FB4DA7992091894`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `768034109E33477F774B77F646B842BB7B62B21046041275A0ADC4B02F62CD69`
+SHA-256: `3152A7823A3F5A1FF7A54B14337945B22C3E53B55C837E52F4ABC884C59D65B3`
 
 ## Novedades
+- **Android 0.2.10:** «Comprobar actualizaciones» en Utilidades; fechas de lanzamiento en RNG Gamer.
+- **Windows 0.3.17:** botón «Comprobar actualizaciones» arriba del menú ≡; fechas de lanzamiento en RNG Gamer; la ayuda incluye todos los atajos de teclado.
 - **Android 0.2.9 — RNG Gamer:** juegos gratis (Epic, Steam, GOG…), estrenos, ofertas y noticias de videojuegos en Utilidades; buscar en la página con barra y versión de escritorio dentro de Utilidades.
-- **Windows 0.3.16 — RNG Gamer:** el icono del mando en la barra lateral abre juegos gratis, estrenos, ofertas y noticias; DNS de salida a elegir en el escudo; JavaScript activado por defecto.
+- **Windows 0.3.17 — RNG Gamer:** el icono del mando en la barra lateral abre juegos gratis, estrenos, ofertas y noticias; DNS de salida a elegir en el escudo; JavaScript activado por defecto.
 - **Android 0.2.8:** ya no se cierran las sesiones de las webs al actualizar; modo oscuro forzado en todas las webs; los controles de vídeo RNG solo salen en pantalla completa (botón «RNG»); accesos de la página de inicio editables (mantén pulsado); desliza una pestaña a la izquierda para cerrarla.
-- **Windows 0.3.16:** ya no se cierran las sesiones de las webs al actualizar o reiniciar.
+- **Windows 0.3.17:** ya no se cierran las sesiones de las webs al actualizar o reiniciar.
 - **Android 0.2.7:** «Abrir en una pestaña nueva» te lleva a ella; abrir en grupo la sigue dejando en segundo plano.
 - **Android 0.2.6 — Pestañas como Firefox:** mantén pulsado un enlace para abrirlo en segundo plano, en un grupo o verlo en vista previa; grupos de pestañas con barra de círculos abajo; una sola barra arriba para ganar espacio. Al cerrar la última pestaña se cierra el navegador.
-- **Windows 0.3.16:** al cerrar la última pestaña se cierra el navegador; va más fluido (vuelve a usar la tarjeta gráfica).
+- **Windows 0.3.17:** al cerrar la última pestaña se cierra el navegador; va más fluido (vuelve a usar la tarjeta gráfica).
 - **Android 0.2.3:** favoritos, historial y ajustes; VPN; sonido en segundo plano; modo Hackerman con huella; utilidades (descargar vídeo, lectura, zoom, QR).
-- **Windows 0.3.16 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
+- **Windows 0.3.17 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
 - **Android 0.2.3 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
 - **Windows 0.3.10 — Aviso en el menú:** el menú (≡) indica cuándo hay una versión nueva y permite actualizar desde ahí.
 - **Windows 0.3.9 — Importar datos** de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox.

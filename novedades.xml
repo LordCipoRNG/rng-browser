@@ -5,13 +5,36 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-09T23:12:00+01:00</updated>
+  <updated>2026-12-09T23:30:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Windows 0.3.17 · Comprobar actualizaciones y atajos</title>
+    <id>rng-browser:desktop:0.3.17</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe"/>
+    <updated>2026-12-09T23:30:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Botón «Comprobar actualizaciones» arriba del menú ≡ (se vuelve morado si hay versión nueva).&lt;/li&gt;
+&lt;li&gt;RNG Gamer: fecha de cada nuevo lanzamiento y próximo estreno.&lt;/li&gt;
+&lt;li&gt;Ayuda: todos los atajos de teclado y los gestos del móvil.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Android 0.2.10 · Comprobar actualizaciones</title>
+    <id>rng-browser:android:0.2.10</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk"/>
+    <updated>2026-12-09T23:30:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;«Comprobar actualizaciones» dentro de Utilidades.&lt;/li&gt;
+&lt;li&gt;RNG Gamer: fecha de cada nuevo lanzamiento y próximo estreno.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
 
   <entry>
     <title>Windows 0.3.16 · RNG Gamer y DNS de salida</title>
     <id>rng-browser:desktop:0.3.16</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe"/>
     <updated>2026-12-09T23:12:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;&lt;b&gt;RNG Gamer&lt;/b&gt; (como GX Corner): pulsa el mando de la barra lateral para ver juegos gratis de Epic, Steam, GOG y más, estrenos, ofertas y noticias de videojuegos.&lt;/li&gt;
@@ -23,7 +46,7 @@
   <entry>
     <title>Android 0.2.9 · RNG Gamer y buscar en la página</title>
     <id>rng-browser:android:0.2.9</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk"/>
     <updated>2026-12-09T23:12:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;&lt;b&gt;RNG Gamer&lt;/b&gt; en Utilidades: juegos gratis, estrenos, ofertas y noticias de videojuegos.&lt;/li&gt;
@@ -35,7 +58,7 @@
   <entry>
     <title>Windows 0.3.15 · Las sesiones ya no se cierran</title>
     <id>rng-browser:desktop:0.3.15</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe"/>
     <updated>2026-12-09T09:15:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Las sesiones de las webs se mantienen al actualizar o reiniciar el navegador (las ventanas privadas no guardan nada).&lt;/li&gt;
@@ -46,7 +69,7 @@
   <entry>
     <title>Android 0.2.8 · Sesiones, modo oscuro y vídeo a pantalla completa</title>
     <id>rng-browser:android:0.2.8</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk"/>
     <updated>2026-12-09T09:15:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Las sesiones de las webs ya no se cierran al actualizar, al cerrar la última pestaña o cuando Android cierra la app.&lt;/li&gt;
@@ -61,7 +84,7 @@
   <entry>
     <title>Android 0.2.7 · Abrir en pestaña nueva te lleva a ella</title>
     <id>rng-browser:android:0.2.7</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk"/>
     <updated>2026-12-09T04:00:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;«Abrir en una pestaña nueva» te lleva directamente a la pestaña.&lt;/li&gt;
@@ -72,7 +95,7 @@
   <entry>
     <title>Windows 0.3.14 · Cerrar con la última pestaña y más fluidez</title>
     <id>rng-browser:desktop:0.3.14</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.16-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe"/>
     <updated>2026-12-09T03:55:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Al cerrar la última pestaña se cierra el navegador.&lt;/li&gt;
@@ -83,7 +106,7 @@
   <entry>
     <title>Android 0.2.6 · Pestañas y grupos como Firefox</title>
     <id>rng-browser:android:0.2.6</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.9.apk"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk"/>
     <updated>2026-12-09T03:55:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Mantén pulsado un enlace: abrir en pestaña nueva, en segundo plano, en un grupo, vista previa, copiar o compartir.&lt;/li&gt;
