@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.11",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.11-win64.exe",
-    "sha256": "23D1AC59F92B08BDBA34E54BBBE1E6EC7229B3483B9C173D8CACD4B68FF27D03",
-    "notes": "Nuevo: ventana flotante siempre visible para leer un PDF o cualquier página (Ctrl+Alt+F). Aviso de actualización en el menú y perfil propio siempre."
+    "version": "0.3.12",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.12-win64.exe",
+    "sha256": "1DF898F08A96C679313D6A0D3F3F6BC60E0761251A4C50C02102AE2FA3B18373",
+    "notes": "Nuevo: sincronizar favoritos con el móvil escaneando un QR (menú ≡ › Sincronizar con el móvil)."
   },
   "android": {
-    "version": "0.1.8",
-    "versionCode": 9,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.1.8.apk",
-    "sha256": "B2EAA2E428423FC4BFCEA2D485380694208FD9D41BADF86C2E158A1FF5AB945D",
-    "notes": "Nuevo: bloqueador de anuncios uBlock Origin integrado (también en pestañas privadas)."
+    "version": "0.2.0",
+    "versionCode": 12,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.0.apk",
+    "sha256": "9718371A0F2B61AE70BC9923F464F59B5C608F9F558C62294A50D2107E2685B3",
+    "notes": "Nuevo: favoritos, historial y ajustes, VPN, sonido en segundo plano, descargar vídeos, modo lectura, escáner QR, MODO PORNO con huella y sincronizar favoritos con el PC."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }

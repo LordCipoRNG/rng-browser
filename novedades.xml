@@ -5,8 +5,36 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-09T00:35:00+01:00</updated>
+  <updated>2026-12-09T02:30:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Android 0.2.0 · Favoritos, VPN, sonido en segundo plano y mucho más</title>
+    <id>rng-browser:android:0.2.0</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.0.apk"/>
+    <updated>2026-12-09T02:30:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Favoritos&lt;/b&gt; con la ⭐ de la barra, &lt;b&gt;historial&lt;/b&gt; y &lt;b&gt;ajustes&lt;/b&gt; (buscador, página de inicio, protección…), sin ajustes avanzados del motor.&lt;/li&gt;
+&lt;li&gt;Las pestañas se recuperan al volver a abrir la app.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;VPN&lt;/b&gt; gratis (Cloudflare WARP) solo para el navegador.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sonido en segundo plano&lt;/b&gt;: YouTube y la música siguen con la pantalla apagada, con controles en la notificación.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;MODO PORNO&lt;/b&gt;: instancia aparte disfrazada de «Michi», todo privado y con huella o PIN.&lt;/li&gt;
+&lt;li&gt;Menú compacto con «Utilidades»: descargar vídeo, modo lectura, zoom por web, escáner QR y modo vídeo.&lt;/li&gt;
+&lt;li&gt;Modo oscuro en webs, tamaño de texto, deslizar la barra para cambiar de pestaña, tirar para recargar y pantalla de Descargas.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sincronizar favoritos con el PC&lt;/b&gt; escaneando un QR, por la wifi de casa.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Windows 0.3.12 · Sincronizar favoritos con el móvil</title>
+    <id>rng-browser:windows:0.3.12</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.12-win64.exe"/>
+    <updated>2026-12-09T02:30:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Sincronizar con el móvil&lt;/b&gt; (menú ≡): enseña un QR; el móvil lo escanea y a partir de ahí los favoritos se comparten por la wifi de casa, sin servidores externos. Los del móvil van a la carpeta «Móvil».&lt;/li&gt;
+&lt;li&gt;Corregido el registro de los complementos al instalar.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
 
   <entry>
     <title>Windows 0.3.11 · Ventana flotante</title>
