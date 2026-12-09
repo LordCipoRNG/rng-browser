@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.12 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.12-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.13 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.13-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `1DF898F08A96C679313D6A0D3F3F6BC60E0761251A4C50C02102AE2FA3B18373`
+SHA-256: `87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.0 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.0.apk)**
+**[Descargar RNG Browser 0.2.1 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.1.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -18,15 +18,14 @@ SHA-256: `1DF898F08A96C679313D6A0D3F3F6BC60E0761251A4C50C02102AE2FA3B18373`
 
 **Sin anuncios:** uBlock Origin viene integrado y se actualiza solo.
 
-**También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR y sincronizar favoritos con el PC.
+**También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `9718371A0F2B61AE70BC9923F464F59B5C608F9F558C62294A50D2107E2685B3`
+SHA-256: `7E2B599855F7FF32A733BD90590DB6A0DC208F45A575EEBF0F9C344A16206F97`
 
 ## Novedades
-- **Android 0.2.0:** favoritos, historial y ajustes; VPN; sonido en segundo plano; MODO PORNO con huella; utilidades (descargar vídeo, lectura, zoom, QR); sincronizar favoritos con el PC por QR.
-- **Windows 0.3.12 — Sincronizar con el móvil:** menú ≡ › «Sincronizar con el móvil» y escanea el QR desde el móvil; los favoritos se comparten por la wifi de casa.
-- **Windows 0.3.12 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
-- **Android 0.2.0 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
+- **Android 0.2.1:** favoritos, historial y ajustes; VPN; sonido en segundo plano; MODO PORNO con huella; utilidades (descargar vídeo, lectura, zoom, QR).
+- **Windows 0.3.13 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
+- **Android 0.2.1 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
 - **Windows 0.3.10 — Aviso en el menú:** el menú (≡) indica cuándo hay una versión nueva y permite actualizar desde ahí.
 - **Windows 0.3.9 — Importar datos** de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox.
 - **Android 0.1.7 — Pantalla de pestañas** con vista previa, pestañas privadas y borrar datos.
