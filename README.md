@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.13 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.13-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.14 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.14-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3`
+SHA-256: `C73558ADFF384E8440BAF9CD16BB959FCA0D1621A0DB69E347898ADD1A90B06F`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.3 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.3.apk)**
+**[Descargar RNG Browser 0.2.6 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.6.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,11 +20,13 @@ SHA-256: `87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `22FB7AC7B07A1D41D43D1A5825051869A65910CC7FA4920A91A70FAAF87E5F6C`
+SHA-256: `E3961EB0A2D80C5DBFE02DB373AA0DBC86F2DFBD842B7FD14E0367989A3F521F`
 
 ## Novedades
+- **Android 0.2.6 — Pestañas como Firefox:** mantén pulsado un enlace para abrirlo en segundo plano, en un grupo o verlo en vista previa; grupos de pestañas con barra de círculos abajo; una sola barra arriba para ganar espacio. Al cerrar la última pestaña se cierra el navegador.
+- **Windows 0.3.14:** al cerrar la última pestaña se cierra el navegador; va más fluido (vuelve a usar la tarjeta gráfica).
 - **Android 0.2.3:** favoritos, historial y ajustes; VPN; sonido en segundo plano; modo Hackerman con huella; utilidades (descargar vídeo, lectura, zoom, QR).
-- **Windows 0.3.13 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
+- **Windows 0.3.14 — Ventana flotante:** saca cualquier pestaña (un PDF, una receta, un chat…) a una ventana compacta siempre por encima de los demás programas, solo con la página y una franja con ↩ (volver) y ✕ (cerrar). Ctrl+Alt+F o clic derecho en la pestaña › «Abrir en ventana flotante».
 - **Android 0.2.3 — Bloqueador de anuncios:** uBlock Origin integrado, también en pestañas privadas.
 - **Windows 0.3.10 — Aviso en el menú:** el menú (≡) indica cuándo hay una versión nueva y permite actualizar desde ahí.
 - **Windows 0.3.9 — Importar datos** de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox.

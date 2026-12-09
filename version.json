@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.13",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.13-win64.exe",
-    "sha256": "87536C4C11DDCBFFB3789EF70961BE133231FAF13BD1A7524AC93041C35350B3",
-    "notes": "Se quita la sincronización con el móvil."
+    "version": "0.3.14",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.14-win64.exe",
+    "sha256": "C73558ADFF384E8440BAF9CD16BB959FCA0D1621A0DB69E347898ADD1A90B06F",
+    "notes": "Al cerrar la última pestaña se cierra el navegador. Va más fluido: vuelve a usar la tarjeta gráfica."
   },
   "android": {
-    "version": "0.2.3",
-    "versionCode": 15,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.3.apk",
-    "sha256": "22FB7AC7B07A1D41D43D1A5825051869A65910CC7FA4920A91A70FAAF87E5F6C",
-    "notes": "Nuevo: modo Hackerman con estilo terminal. Además: favoritos, historial, VPN, sonido en segundo plano, descargar vídeos, modo lectura y escáner QR."
+    "version": "0.2.6",
+    "versionCode": 18,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.6.apk",
+    "sha256": "E3961EB0A2D80C5DBFE02DB373AA0DBC86F2DFBD842B7FD14E0367989A3F521F",
+    "notes": "Menú de enlaces como Firefox (abrir en segundo plano, en grupo, vista previa), grupos de pestañas, una sola barra arriba y al cerrar la última pestaña se cierra el navegador."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
