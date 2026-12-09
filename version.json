@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.14",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.14-win64.exe",
-    "sha256": "C73558ADFF384E8440BAF9CD16BB959FCA0D1621A0DB69E347898ADD1A90B06F",
-    "notes": "Al cerrar la última pestaña se cierra el navegador. Va más fluido: vuelve a usar la tarjeta gráfica."
+    "version": "0.3.15",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.15-win64.exe",
+    "sha256": "29FF681498A72E9C707D9843805180C268D734C8553FED5698F6F187C68B5CE6",
+    "notes": "Las sesiones de las webs ya no se cierran al actualizar o reiniciar el navegador."
   },
   "android": {
-    "version": "0.2.7",
-    "versionCode": 19,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.7.apk",
-    "sha256": "2CB72C975D3A34C332A6B992EF3414318BC595A5B1E24BE61555A1571D29CE38",
-    "notes": "«Abrir en una pestaña nueva» te lleva a la pestaña; abrir en grupo la deja en segundo plano. Aviso «Cambiar» más breve. Además: menú de enlaces como Firefox, grupos de pestañas, una sola barra arriba y al cerrar la última pestaña se cierra el navegador."
+    "version": "0.2.8",
+    "versionCode": 20,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.8.apk",
+    "sha256": "FFD1F4D0E637246ED698D85E6376D4A0E4B7B5009B26A180FDE30A66E1D7C531",
+    "notes": "Las sesiones ya no se cierran al actualizar. Modo oscuro forzado. Controles de vídeo RNG solo en pantalla completa (botón «RNG»). Accesos de inicio editables. Desliza una pestaña a la izquierda para cerrarla."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
