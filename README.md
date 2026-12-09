@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `C73558ADFF384E8440BAF9CD16BB959FCA0D1621A0DB69E347898ADD1A90B06F`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.6 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.6.apk)**
+**[Descargar RNG Browser 0.2.7 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.7.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `C73558ADFF384E8440BAF9CD16BB959FCA0D1621A0DB69E347898ADD1A90B06F`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `E3961EB0A2D80C5DBFE02DB373AA0DBC86F2DFBD842B7FD14E0367989A3F521F`
+SHA-256: `2CB72C975D3A34C332A6B992EF3414318BC595A5B1E24BE61555A1571D29CE38`
 
 ## Novedades
+- **Android 0.2.7:** «Abrir en una pestaña nueva» te lleva a ella; abrir en grupo la sigue dejando en segundo plano.
 - **Android 0.2.6 — Pestañas como Firefox:** mantén pulsado un enlace para abrirlo en segundo plano, en un grupo o verlo en vista previa; grupos de pestañas con barra de círculos abajo; una sola barra arriba para ganar espacio. Al cerrar la última pestaña se cierra el navegador.
 - **Windows 0.3.14:** al cerrar la última pestaña se cierra el navegador; va más fluido (vuelve a usar la tarjeta gráfica).
 - **Android 0.2.3:** favoritos, historial y ajustes; VPN; sonido en segundo plano; modo Hackerman con huella; utilidades (descargar vídeo, lectura, zoom, QR).

@@ -6,11 +6,11 @@
     "notes": "Al cerrar la última pestaña se cierra el navegador. Va más fluido: vuelve a usar la tarjeta gráfica."
   },
   "android": {
-    "version": "0.2.6",
-    "versionCode": 18,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.6.apk",
-    "sha256": "E3961EB0A2D80C5DBFE02DB373AA0DBC86F2DFBD842B7FD14E0367989A3F521F",
-    "notes": "Menú de enlaces como Firefox (abrir en segundo plano, en grupo, vista previa), grupos de pestañas, una sola barra arriba y al cerrar la última pestaña se cierra el navegador."
+    "version": "0.2.7",
+    "versionCode": 19,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.7.apk",
+    "sha256": "2CB72C975D3A34C332A6B992EF3414318BC595A5B1E24BE61555A1571D29CE38",
+    "notes": "«Abrir en una pestaña nueva» te lleva a la pestaña; abrir en grupo la deja en segundo plano. Aviso «Cambiar» más breve. Además: menú de enlaces como Firefox, grupos de pestañas, una sola barra arriba y al cerrar la última pestaña se cierra el navegador."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
