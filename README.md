@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.17 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.17-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.18 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.18-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `7F2D02001D5C59E017FBE64CCFFABBDAF56C37CA555EEE7128617CF8A3EAD4E8`
+SHA-256: `828271C7A7FF339635D302C0D8580DFA07DC8229D6BED6FF749C84A7E25E39D7`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.10 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk)**
@@ -23,6 +23,7 @@ SHA-256: `7F2D02001D5C59E017FBE64CCFFABBDAF56C37CA555EEE7128617CF8A3EAD4E8`
 SHA-256: `3152A7823A3F5A1FF7A54B14337945B22C3E53B55C837E52F4ABC884C59D65B3`
 
 ## Novedades
+- **Windows 0.3.18:** el botón «Comprobar actualizaciones» se ve más.
 - **Android 0.2.10:** «Comprobar actualizaciones» en Utilidades; fechas de lanzamiento en RNG Gamer.
 - **Windows 0.3.17:** botón «Comprobar actualizaciones» arriba del menú ≡; fechas de lanzamiento en RNG Gamer; la ayuda incluye todos los atajos de teclado.
 - **Android 0.2.9 — RNG Gamer:** juegos gratis (Epic, Steam, GOG…), estrenos, ofertas y noticias de videojuegos en Utilidades; buscar en la página con barra y versión de escritorio dentro de Utilidades.
