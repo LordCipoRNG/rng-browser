@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.18 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.18-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.20 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `828271C7A7FF339635D302C0D8580DFA07DC8229D6BED6FF749C84A7E25E39D7`
+SHA-256: `59E35042611B7C52924A29EE7269DDE1F6E4FF6BE4C207266CB4009EB4E1F15D`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.10 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk)**
+**[Descargar RNG Browser 0.2.11 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,11 @@ SHA-256: `828271C7A7FF339635D302C0D8580DFA07DC8229D6BED6FF749C84A7E25E39D7`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `3152A7823A3F5A1FF7A54B14337945B22C3E53B55C837E52F4ABC884C59D65B3`
+SHA-256: `102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372`
 
 ## Novedades
+- **Windows 0.3.20 — uBlock Origin:** sustituye al bloqueador de Waterfox, se abre desde el escudo RNG y vuelve a su configuración en cada arranque; engranaje en el menú principal y barra sin flecha.
+- **Android 0.2.11:** botón de actualizar centrado en RNG Gamer.
 - **Windows 0.3.18:** el botón «Comprobar actualizaciones» se ve más.
 - **Android 0.2.10:** «Comprobar actualizaciones» en Utilidades; fechas de lanzamiento en RNG Gamer.
 - **Windows 0.3.17:** botón «Comprobar actualizaciones» arriba del menú ≡; fechas de lanzamiento en RNG Gamer; la ayuda incluye todos los atajos de teclado.

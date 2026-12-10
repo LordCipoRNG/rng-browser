@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.18",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.18-win64.exe",
-    "sha256": "828271C7A7FF339635D302C0D8580DFA07DC8229D6BED6FF749C84A7E25E39D7",
-    "notes": "El botón «Comprobar actualizaciones» del menú se ve más. Incluye lo de la 0.3.17: fechas en RNG Gamer y todos los atajos en la ayuda."
+    "version": "0.3.20",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe",
+    "sha256": "59E35042611B7C52924A29EE7269DDE1F6E4FF6BE4C207266CB4009EB4E1F15D",
+    "notes": "uBlock Origin integrado en el escudo RNG (sustituye al bloqueador de Waterfox) y se limpia en cada arranque. Engranaje en el menú principal y barra sin flecha."
   },
   "android": {
-    "version": "0.2.10",
-    "versionCode": 22,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.10.apk",
-    "sha256": "3152A7823A3F5A1FF7A54B14337945B22C3E53B55C837E52F4ABC884C59D65B3",
-    "notes": "«Comprobar actualizaciones» en Utilidades. Fechas de lanzamiento en RNG Gamer."
+    "version": "0.2.11",
+    "versionCode": 23,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk",
+    "sha256": "102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372",
+    "notes": "RNG Gamer: botón de actualizar centrado."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
 }
