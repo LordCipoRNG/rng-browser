@@ -5,13 +5,23 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-11T00:37:00+01:00</updated>
+  <updated>2026-12-11T19:52:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Windows 0.3.21 · Webs internas sin errores</title>
+    <id>rng-browser:desktop:0.3.21</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
+    <updated>2026-12-11T19:52:00+01:00</updated>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;«Solo HTTPS» pasa a &lt;b&gt;«HTTPS primero»&lt;/b&gt;, como Firefox, Chrome y Edge: se intenta siempre HTTPS y, si una web no lo tiene (intranets, webs de empresa, routers), se abre por HTTP en vez de dar PR_CONNECT_RESET_ERROR.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
 
   <entry>
     <title>Windows 0.3.20 · uBlock Origin integrado</title>
     <id>rng-browser:desktop:0.3.20</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-11T00:37:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;&lt;b&gt;uBlock Origin&lt;/b&gt; sustituye al bloqueador de Waterfox. Se abre desde el escudo RNG.&lt;/li&gt;
@@ -34,7 +44,7 @@
   <entry>
     <title>Windows 0.3.18 · Botón de actualizaciones más visible</title>
     <id>rng-browser:desktop:0.3.18</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-09T23:53:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;El botón «Comprobar actualizaciones» del menú ≡ ahora destaca con un recuadro morado.&lt;/li&gt;
@@ -44,7 +54,7 @@
   <entry>
     <title>Windows 0.3.17 · Comprobar actualizaciones y atajos</title>
     <id>rng-browser:desktop:0.3.17</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-09T23:30:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Botón «Comprobar actualizaciones» arriba del menú ≡ (se vuelve morado si hay versión nueva).&lt;/li&gt;
@@ -67,7 +77,7 @@
   <entry>
     <title>Windows 0.3.16 · RNG Gamer y DNS de salida</title>
     <id>rng-browser:desktop:0.3.16</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-09T23:12:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;&lt;b&gt;RNG Gamer&lt;/b&gt; (como GX Corner): pulsa el mando de la barra lateral para ver juegos gratis de Epic, Steam, GOG y más, estrenos, ofertas y noticias de videojuegos.&lt;/li&gt;
@@ -91,7 +101,7 @@
   <entry>
     <title>Windows 0.3.15 · Las sesiones ya no se cierran</title>
     <id>rng-browser:desktop:0.3.15</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-09T09:15:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Las sesiones de las webs se mantienen al actualizar o reiniciar el navegador (las ventanas privadas no guardan nada).&lt;/li&gt;
@@ -128,7 +138,7 @@
   <entry>
     <title>Windows 0.3.14 · Cerrar con la última pestaña y más fluidez</title>
     <id>rng-browser:desktop:0.3.14</id>
-    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe"/>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe"/>
     <updated>2026-12-09T03:55:00+01:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;Al cerrar la última pestaña se cierra el navegador.&lt;/li&gt;

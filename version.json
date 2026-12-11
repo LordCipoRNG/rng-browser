@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.20",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe",
-    "sha256": "59E35042611B7C52924A29EE7269DDE1F6E4FF6BE4C207266CB4009EB4E1F15D",
-    "notes": "uBlock Origin integrado en el escudo RNG (sustituye al bloqueador de Waterfox) y se limpia en cada arranque. Engranaje en el menú principal y barra sin flecha."
+    "version": "0.3.21",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe",
+    "sha256": "9FECCBFE06006D8A8D1D8C7AB94B83BC336E222DCD4E449128E02610B8E2AF0C",
+    "notes": "HTTPS primero: las webs internas o de empresa sin HTTPS se abren por HTTP en vez de dar error de conexión."
   },
   "android": {
     "version": "0.2.11",

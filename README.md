@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.20 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.20-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.21 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `59E35042611B7C52924A29EE7269DDE1F6E4FF6BE4C207266CB4009EB4E1F15D`
+SHA-256: `9FECCBFE06006D8A8D1D8C7AB94B83BC336E222DCD4E449128E02610B8E2AF0C`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.11 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk)**
@@ -23,6 +23,7 @@ SHA-256: `59E35042611B7C52924A29EE7269DDE1F6E4FF6BE4C207266CB4009EB4E1F15D`
 SHA-256: `102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372`
 
 ## Novedades
+- **Windows 0.3.21:** «HTTPS primero» como Firefox, Chrome y Edge: intenta siempre HTTPS y, si una web (intranets, webs de empresa, routers) no lo tiene, la abre por HTTP sin error.
 - **Windows 0.3.20 — uBlock Origin:** sustituye al bloqueador de Waterfox, se abre desde el escudo RNG y vuelve a su configuración en cada arranque; engranaje en el menú principal y barra sin flecha.
 - **Android 0.2.11:** botón de actualizar centrado en RNG Gamer.
 - **Windows 0.3.18:** el botón «Comprobar actualizaciones» se ve más.
