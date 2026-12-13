@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.21",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.21-win64.exe",
-    "sha256": "9FECCBFE06006D8A8D1D8C7AB94B83BC336E222DCD4E449128E02610B8E2AF0C",
-    "notes": "HTTPS primero: las webs internas o de empresa sin HTTPS se abren por HTTP en vez de dar error de conexión."
+    "version": "0.3.22",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.22-win64.exe",
+    "sha256": "323E0E465E8359F5976C613343D20DCC22C2B13FFD17D8DE9A2EB8D8CD768399",
+    "notes": "Arreglo de la VPN automática: las webs que tampoco cargan por la VPN vuelven a abrirse directas en vez de quedarse en «La conexión ha caducado»."
   },
   "android": {
     "version": "0.2.11",
