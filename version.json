@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.23",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.23-win64.exe",
-    "sha256": "31A05508041349C8A2E6F5208C50660F944FEEBE722949133EE0CF1D3A52AB4C",
-    "notes": "Nuevo «Informar de un fallo o mejora…» en el menú, con código de soporte para que el equipo de RNG revise tu navegador."
+    "version": "0.3.24",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.24-win64.exe",
+    "sha256": "F45F28ABBFA0ECBB7CE545AA034F4859ED113A1CB5EF095FA5D9598CE6F61693",
+    "notes": "VPN mucho más rápida y, cuando una web va por la VPN, sus vídeos y enlaces también."
   },
   "android": {
     "version": "0.2.11",

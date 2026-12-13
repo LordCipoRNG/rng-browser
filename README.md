@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.23 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.23-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.24 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.24-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `31A05508041349C8A2E6F5208C50660F944FEEBE722949133EE0CF1D3A52AB4C`
+SHA-256: `F45F28ABBFA0ECBB7CE545AA034F4859ED113A1CB5EF095FA5D9598CE6F61693`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.11 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk)**
@@ -23,6 +23,7 @@ SHA-256: `31A05508041349C8A2E6F5208C50660F944FEEBE722949133EE0CF1D3A52AB4C`
 SHA-256: `102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372`
 
 ## Novedades
+- **Windows 0.3.24 — VPN más rápida:** las webs empiezan a cargar por la VPN en menos de medio segundo (antes ~10 s); y cuando una web va por la VPN, sus vídeos, imágenes y los enlaces que abres desde ella también, así ya no se quedan bloqueados.
 - **Windows 0.3.23 — Fallos y mejoras:** desde el menú puedes contarnos un fallo o una idea con un formulario guiado; y si el equipo de RNG te da un código de soporte, al escribirlo puede revisar tu navegador 30 minutos (ves cada paso y puedes desconectar).
 - **Windows 0.3.22:** la VPN automática ya no deja webs atascadas con «La conexión ha caducado»; la verificación anti-bots de Cloudflare nunca va por la VPN.
 - **Windows 0.3.21:** «HTTPS primero» como Firefox, Chrome y Edge: intenta siempre HTTPS y, si una web (intranets, webs de empresa, routers) no lo tiene, la abre por HTTP sin error.
