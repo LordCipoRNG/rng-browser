@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.23 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.23-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.22 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.22-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `0036F7C5C09A2D651F1831BFCB437ED5CB7AA234D826D7032EA39C1B232E20AF`
+SHA-256: `323E0E465E8359F5976C613343D20DCC22C2B13FFD17D8DE9A2EB8D8CD768399`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.11 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk)**
@@ -23,7 +23,6 @@ SHA-256: `0036F7C5C09A2D651F1831BFCB437ED5CB7AA234D826D7032EA39C1B232E20AF`
 SHA-256: `102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372`
 
 ## Novedades
-- **Windows 0.3.23 — Fallos y mejoras:** desde el menú puedes contarnos un fallo o una idea con un formulario guiado; y si el equipo de RNG te da un código de soporte, al escribirlo puede revisar tu navegador 30 minutos (ves cada paso y puedes desconectar).
 - **Windows 0.3.22:** la VPN automática ya no deja webs atascadas con «La conexión ha caducado»; la verificación anti-bots de Cloudflare nunca va por la VPN.
 - **Windows 0.3.21:** «HTTPS primero» como Firefox, Chrome y Edge: intenta siempre HTTPS y, si una web (intranets, webs de empresa, routers) no lo tiene, la abre por HTTP sin error.
 - **Windows 0.3.20 — uBlock Origin:** sustituye al bloqueador de Waterfox, se abre desde el escudo RNG y vuelve a su configuración en cada arranque; engranaje en el menú principal y barra sin flecha.
