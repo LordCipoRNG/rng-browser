@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.22",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.22-win64.exe",
-    "sha256": "323E0E465E8359F5976C613343D20DCC22C2B13FFD17D8DE9A2EB8D8CD768399",
-    "notes": "Arreglo de la VPN automática: las webs que tampoco cargan por la VPN vuelven a abrirse directas en vez de quedarse en «La conexión ha caducado»."
+    "version": "0.3.23",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.23-win64.exe",
+    "sha256": "0036F7C5C09A2D651F1831BFCB437ED5CB7AA234D826D7032EA39C1B232E20AF",
+    "notes": "Nuevo «Informar de un fallo o mejora…» en el menú, con código de soporte para que el equipo de RNG revise tu navegador."
   },
   "android": {
     "version": "0.2.11",
@@ -12,5 +12,6 @@
     "sha256": "102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372",
     "notes": "RNG Gamer: botón de actualizar centrado."
   },
-  "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"
+  "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
+  "soporte": "https://rng-soporte.samucampillo14.workers.dev"
 }
