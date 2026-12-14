@@ -6,11 +6,11 @@
     "notes": "Al abrir el navegador, las webs que van por la VPN esperan a que arranque y la usan."
   },
   "android": {
-    "version": "0.2.11",
-    "versionCode": 23,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.11.apk",
-    "sha256": "102E0AA4F0822468475496455E34DD9CD2DEA6E64F759E8C8053AA0C56826372",
-    "notes": "RNG Gamer: botón de actualizar centrado."
+    "version": "0.2.12",
+    "versionCode": 24,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.12.apk",
+    "sha256": "DBDFDB291A45252F361253765B9A490DDD11E0AD0F7C797E1CBA52DD48E22AAC",
+    "notes": "Los vídeos ya no se ven con un velo encima con el modo oscuro forzado."
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
