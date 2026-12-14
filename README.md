@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `A7318C78AB010A389036DD9F7352945267FBCFA05D0143AFE02D61B70FFBFDC2`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.12 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.12.apk)**
+**[Descargar RNG Browser 0.2.13 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.13.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `A7318C78AB010A389036DD9F7352945267FBCFA05D0143AFE02D61B70FFBFDC2`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `DBDFDB291A45252F361253765B9A490DDD11E0AD0F7C797E1CBA52DD48E22AAC`
+SHA-256: `AA664D69DBE1E3F7D8975AB72F80D36388CC3575D106F2A0D16D1C046342F895`
 
 ## Novedades
+- **Android 0.2.13 — historial:** mantén pulsada una página y elige «Seleccionar varias…»; marca las que quieras y ábrelas todas a la vez en pestañas nuevas (o bórralas).
 - **Android 0.2.12 — vídeos sin velo:** con el modo oscuro forzado, los vídeos se veían lavados, como con una capa translúcida encima; ahora se ven con sus colores reales y los reproductores ya no se oscurecen.
 - **Windows 0.3.25 — VPN al abrir:** al arrancar el navegador, las webs que van por la VPN esperan unos segundos a que esté lista y la usan, en vez de quedarse colgadas; si alguna falló mientras tanto, se recarga sola.
 - **Windows 0.3.24 — VPN más rápida:** las webs empiezan a cargar por la VPN en menos de medio segundo (antes ~10 s); y cuando una web va por la VPN, sus vídeos, imágenes y los enlaces que abres desde ella también, así ya no se quedan bloqueados.
