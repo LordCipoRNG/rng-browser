@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.25 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.25-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.26 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.26-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `A7318C78AB010A389036DD9F7352945267FBCFA05D0143AFE02D61B70FFBFDC2`
+SHA-256: `56400F6C9909781F48E491F4729C6EBE59AE9F7C7BB446F0C87E5BF43DF1E28C`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.13 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.13.apk)**
+**[Descargar RNG Browser 0.2.14 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.14.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,11 @@ SHA-256: `A7318C78AB010A389036DD9F7352945267FBCFA05D0143AFE02D61B70FFBFDC2`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `AA664D69DBE1E3F7D8975AB72F80D36388CC3575D106F2A0D16D1C046342F895`
+SHA-256: `47C64FE6A4A2EA1A00DCE9108F82CD315A0A60BFFB61EC2048715324515CFB06`
 
 ## Novedades
+- **Windows 0.3.26 y Android 0.2.14 — actualizaciones automáticas:** RNG Browser se descarga e instala solo las versiones nuevas (en Windows al cerrarlo; en Android al salir de la app, tras dar una vez el permiso «Instalar apps desconocidas»). Después se abre la página de novedades.
+- **Android 0.2.14:** reproductor en la pantalla de bloqueo para pausar el vídeo, y deslizar una pestaña a la derecha también la cierra.
 - **Android 0.2.13 — historial:** mantén pulsada una página y elige «Seleccionar varias…»; marca las que quieras y ábrelas todas a la vez en pestañas nuevas (o bórralas).
 - **Android 0.2.12 — vídeos sin velo:** con el modo oscuro forzado, los vídeos se veían lavados, como con una capa translúcida encima; ahora se ven con sus colores reales y los reproductores ya no se oscurecen.
 - **Windows 0.3.25 — VPN al abrir:** al arrancar el navegador, las webs que van por la VPN esperan unos segundos a que esté lista y la usan, en vez de quedarse colgadas; si alguna falló mientras tanto, se recarga sola.
