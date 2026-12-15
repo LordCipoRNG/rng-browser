@@ -5,8 +5,24 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-15T18:50:00+01:00</updated>
+  <updated>2026-12-15T19:10:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Android 0.2.16 · Quality of life</title>
+    <id>rng-browser:android:0.2.16</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.16.apk"/>
+    <updated>2026-12-15T19:10:00+01:00</updated>
+    <content type="html">&lt;p&gt;Quality of life.&lt;/p&gt;</content>
+  </entry>
+
+  <entry>
+    <title>Windows 0.3.28 · Quality of life</title>
+    <id>rng-browser:desktop:0.3.28</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.28-win64.exe"/>
+    <updated>2026-12-15T19:10:00+01:00</updated>
+    <content type="html">&lt;p&gt;Quality of life.&lt;/p&gt;</content>
+  </entry>
 
   <entry>
     <title>Android 0.2.15 · Quality of life</title>

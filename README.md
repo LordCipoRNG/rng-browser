@@ -3,14 +3,14 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.27 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.27-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.28 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.28-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `69C1676BB6B5466EE499F4CED494BC7082E8D86EF7EC8C0677E7573E078F5B11`
+SHA-256: `629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.15 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.15.apk)**
+**[Descargar RNG Browser 0.2.16 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.16.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `69C1676BB6B5466EE499F4CED494BC7082E8D86EF7EC8C0677E7573E078F5B11`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `0C8FC7847402F5A4EC20DA063E1C542501C9868EA5D61BF5385D79F23652A541`
+SHA-256: `76481011E01BAFB232829CD56A8E5B0A55B9B628B3B006A6806ADE1BFEDA53D9`
 
 ## Novedades
+- **Windows 0.3.28 y Android 0.2.16:** Quality of life.
 - **Windows 0.3.27 y Android 0.2.15:** Quality of life.
 - **Windows 0.3.26 y Android 0.2.14 — actualizaciones automáticas:** RNG Browser se descarga e instala solo las versiones nuevas (en Windows al cerrarlo; en Android al salir de la app, tras dar una vez el permiso «Instalar apps desconocidas»). Después se abre la página de novedades.
 - **Android 0.2.14:** reproductor en la pantalla de bloqueo para pausar el vídeo, y deslizar una pestaña a la derecha también la cierra.
