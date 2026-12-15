@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "0.3.26",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.26-win64.exe",
-    "sha256": "56400F6C9909781F48E491F4729C6EBE59AE9F7C7BB446F0C87E5BF43DF1E28C",
-    "notes": "Actualizaciones automáticas: a partir de ahora RNG Browser se actualiza solo al cerrarlo."
+    "version": "0.3.27",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.27-win64.exe",
+    "sha256": "69C1676BB6B5466EE499F4CED494BC7082E8D86EF7EC8C0677E7573E078F5B11",
+    "notes": "Quality of life"
   },
   "android": {
-    "version": "0.2.14",
-    "versionCode": 26,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.14.apk",
-    "sha256": "47C64FE6A4A2EA1A00DCE9108F82CD315A0A60BFFB61EC2048715324515CFB06",
-    "notes": "Se actualiza solo, reproductor en la pantalla de bloqueo y cerrar pestañas deslizando a la derecha."
+    "version": "0.2.15",
+    "versionCode": 27,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.15.apk",
+    "sha256": "0C8FC7847402F5A4EC20DA063E1C542501C9868EA5D61BF5385D79F23652A541",
+    "notes": "Quality of life"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
