@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.16 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.16.apk)**
+**[Descargar RNG Browser 0.2.17 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.17.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `76481011E01BAFB232829CD56A8E5B0A55B9B628B3B006A6806ADE1BFEDA53D9`
+SHA-256: `ED9F30C946ED71740930B5B66182F1A7C5BA5F49C5968DC3F47B162462FBD740`
 
 ## Novedades
+- **Android 0.2.17:** Botón para girar la pantalla en el reproductor RNG.
 - **Windows 0.3.28 y Android 0.2.16:** Quality of life.
 - **Windows 0.3.27 y Android 0.2.15:** Quality of life.
 - **Windows 0.3.26 y Android 0.2.14 — actualizaciones automáticas:** RNG Browser se descarga e instala solo las versiones nuevas (en Windows al cerrarlo; en Android al salir de la app, tras dar una vez el permiso «Instalar apps desconocidas»). Después se abre la página de novedades.

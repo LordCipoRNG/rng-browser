@@ -6,11 +6,11 @@
     "notes": "Quality of life"
   },
   "android": {
-    "version": "0.2.16",
-    "versionCode": 28,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.16.apk",
-    "sha256": "76481011E01BAFB232829CD56A8E5B0A55B9B628B3B006A6806ADE1BFEDA53D9",
-    "notes": "Quality of life"
+    "version": "0.2.17",
+    "versionCode": 29,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.17.apk",
+    "sha256": "ED9F30C946ED71740930B5B66182F1A7C5BA5F49C5968DC3F47B162462FBD740",
+    "notes": "Botón para girar la pantalla en el reproductor RNG"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"

@@ -5,8 +5,16 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-15T19:10:00+01:00</updated>
+  <updated>2026-12-20T03:40:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Android 0.2.17 · Botón para girar la pantalla en el reproductor RNG</title>
+    <id>rng-browser:android:0.2.17</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.17.apk"/>
+    <updated>2026-12-20T03:40:00+01:00</updated>
+    <content type="html">&lt;p&gt;Botón para girar la pantalla en el reproductor RNG: en pantalla completa, un toque cambia entre horizontal y vertical.&lt;/p&gt;</content>
+  </entry>
 
   <entry>
     <title>Android 0.2.16 · Quality of life</title>
