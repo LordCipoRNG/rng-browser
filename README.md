@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.28 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.28-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.29 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.29-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58`
+SHA-256: `E3AE5558932A2A55D17D5F11C168A311CA5D962D67F5CF6552E04CB8F61048AF`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.17 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.17.apk)**
@@ -23,6 +23,7 @@ SHA-256: `629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58`
 SHA-256: `ED9F30C946ED71740930B5B66182F1A7C5BA5F49C5968DC3F47B162462FBD740`
 
 ## Novedades
+- **Windows 0.3.29:** VPN automática más rápida: las webs bloqueadas pasan solas a la VPN en unos segundos.
 - **Android 0.2.17:** Botón para girar la pantalla en el reproductor RNG.
 - **Windows 0.3.28 y Android 0.2.16:** Quality of life.
 - **Windows 0.3.27 y Android 0.2.15:** Quality of life.

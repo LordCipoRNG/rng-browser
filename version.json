@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.28",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.28-win64.exe",
-    "sha256": "629C0C4EB390B64ADB0B4EE0A18C2E0470440C64045923189725BFD631871F58",
-    "notes": "Quality of life"
+    "version": "0.3.29",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.29-win64.exe",
+    "sha256": "E3AE5558932A2A55D17D5F11C168A311CA5D962D67F5CF6552E04CB8F61048AF",
+    "notes": "VPN automática más rápida: las webs bloqueadas pasan solas a la VPN en unos segundos"
   },
   "android": {
     "version": "0.2.17",
