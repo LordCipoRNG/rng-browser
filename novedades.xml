@@ -5,8 +5,16 @@
   <id>https://github.com/LordCipoRNG/rng-browser</id>
   <link rel="alternate" href="https://github.com/LordCipoRNG/rng-browser"/>
   <link rel="self" href="https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml"/>
-  <updated>2026-12-21T21:40:00+01:00</updated>
+  <updated>2026-12-21T21:58:00+01:00</updated>
   <author><name>RNG Browser</name></author>
+
+  <entry>
+    <title>Windows 0.3.31 · Lupa de zoom en la barra de direcciones y el % de zoom bajo ella</title>
+    <id>rng-browser:desktop:0.3.31</id>
+    <link href="https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.31-win64.exe"/>
+    <updated>2026-12-21T21:58:00+01:00</updated>
+    <content type="html">&lt;p&gt;Al cambiar el zoom (Ctrl + rueda) se ve el porcentaje justo debajo de la barra de direcciones, y mientras la página tiene zoom aparece una lupa al final de la barra: púlsala para volver al 100 %.&lt;/p&gt;</content>
+  </entry>
 
   <entry>
     <title>Windows 0.3.30 · Indicador de zoom y actualizaciones más seguras</title>

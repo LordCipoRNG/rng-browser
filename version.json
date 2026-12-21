@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "0.3.30",
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.30-win64.exe",
-    "sha256": "BBD6BFF59EA8191C3C58EA66253136EA5D0289A46D3D330A9B374CB08EB0E998",
-    "notes": "Indicador de zoom y actualizaciones más seguras"
+    "version": "0.3.31",
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.31-win64.exe",
+    "sha256": "893BE941F86271194F333B3BC93ED799520A34C09B5D1295CF08778EB4678B58",
+    "notes": "Lupa de zoom en la barra de direcciones y el % de zoom bajo ella"
   },
   "android": {
     "version": "0.2.17",
