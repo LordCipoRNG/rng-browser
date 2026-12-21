@@ -6,11 +6,11 @@
     "notes": "Lupa de zoom en la barra de direcciones y el % de zoom bajo ella"
   },
   "android": {
-    "version": "0.2.17",
-    "versionCode": 29,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.17.apk",
-    "sha256": "ED9F30C946ED71740930B5B66182F1A7C5BA5F49C5968DC3F47B162462FBD740",
-    "notes": "Botón para girar la pantalla en el reproductor RNG"
+    "version": "0.2.18",
+    "versionCode": 30,
+    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.18.apk",
+    "sha256": "DC28BCC0BEB362854321245A79B6EE1AA8928A45FF67F7C61F5B1CBC8D8FD97D",
+    "notes": "Modo oscuro que respeta el de cada web y giro de pantalla más fiable"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
