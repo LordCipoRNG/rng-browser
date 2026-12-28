@@ -3,11 +3,11 @@
 Navegador privado con VPN integrada, contenedores, protección anti-rastreo y modo vídeo.
 
 ## Windows 10/11 (64 bits)
-**[Descargar RNG Browser 0.3.31 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.31-win64.exe)** — no necesita administrador.
+**[Descargar RNG Browser 0.3.32 para Windows](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Setup-0.3.32-win64.exe)** — no necesita administrador.
 
 ¿Vienes de otro navegador? Al abrir RNG Browser te ofrece importar marcadores, contraseñas, historial y sesiones de Chrome, Edge, Brave, Opera, Vivaldi, Firefox o Waterfox (también desde el botón «Importar datos» del menú » de la barra).
 
-SHA-256: `893BE941F86271194F333B3BC93ED799520A34C09B5D1295CF08778EB4678B58`
+SHA-256: `2B450EC6ACE170C90399E8E15D954E43ABA299B20AEE996A340B776AE2003A5B`
 
 ## Android 8 o superior (64 bits)
 **[Descargar RNG Browser 0.2.23 para Android](https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.23/RNG-Browser-Android-0.2.23.apk)**
@@ -23,6 +23,7 @@ SHA-256: `893BE941F86271194F333B3BC93ED799520A34C09B5D1295CF08778EB4678B58`
 SHA-256: `0CB0500FAD28AC0552C2B621936D1121BEA67B8223710A7D5C95D91D2C7D279E`
 
 ## Novedades
+- **Windows 0.3.32:** Mantener pulsado Ctrl+R limpia la caché y recarga la página.
 - **Android 0.2.23:** Bloqueador de anuncios mejorado, modo oscuro propio de cada web y pestañas que ya no se pierden.
 - **Android 0.2.22:** Recargar ya no salta al desplazarse en chats y el botón RNG no tapa otras partes de la web.
 - **Android 0.2.21:** Mejoras de vídeo.
