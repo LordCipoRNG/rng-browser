@@ -6,11 +6,11 @@
     "notes": "Lupa de zoom en la barra de direcciones y el % de zoom bajo ella"
   },
   "android": {
-    "version": "0.2.22",
-    "versionCode": 34,
-    "url": "https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.22.apk",
-    "sha256": "C6991763A4B70A2A00052A804EF66FA18D8F674AA344F648E17C6DE47D18EB68",
-    "notes": "Recargar ya no salta al desplazarse en chats y el botón RNG no tapa otras partes de la web"
+    "version": "0.2.23",
+    "versionCode": 35,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.23/RNG-Browser-Android-0.2.23.apk",
+    "sha256": "0CB0500FAD28AC0552C2B621936D1121BEA67B8223710A7D5C95D91D2C7D279E",
+    "notes": "Bloqueador de anuncios mejorado, modo oscuro propio de cada web y pestañas que ya no se pierden"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"

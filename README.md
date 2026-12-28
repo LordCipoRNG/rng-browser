@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `893BE941F86271194F333B3BC93ED799520A34C09B5D1295CF08778EB4678B58`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.22 para Android](https://github.com/LordCipoRNG/rng-browser/raw/main/descargas/RNG-Browser-Android-0.2.22.apk)**
+**[Descargar RNG Browser 0.2.23 para Android](https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.23/RNG-Browser-Android-0.2.23.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `893BE941F86271194F333B3BC93ED799520A34C09B5D1295CF08778EB4678B58`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `C6991763A4B70A2A00052A804EF66FA18D8F674AA344F648E17C6DE47D18EB68`
+SHA-256: `0CB0500FAD28AC0552C2B621936D1121BEA67B8223710A7D5C95D91D2C7D279E`
 
 ## Novedades
+- **Android 0.2.23:** Bloqueador de anuncios mejorado, modo oscuro propio de cada web y pestañas que ya no se pierden.
 - **Android 0.2.22:** Recargar ya no salta al desplazarse en chats y el botón RNG no tapa otras partes de la web.
 - **Android 0.2.21:** Mejoras de vídeo.
 - **Android 0.2.19:** Reproductor RNG sin los controles de la web asomando por debajo.
