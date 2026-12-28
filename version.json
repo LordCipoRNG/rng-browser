@@ -6,11 +6,11 @@
     "notes": "Mantener pulsado Ctrl+R limpia la caché y recarga la página"
   },
   "android": {
-    "version": "0.2.23",
-    "versionCode": 35,
-    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.23/RNG-Browser-Android-0.2.23.apk",
-    "sha256": "0CB0500FAD28AC0552C2B621936D1121BEA67B8223710A7D5C95D91D2C7D279E",
-    "notes": "Bloqueador de anuncios mejorado, modo oscuro propio de cada web y pestañas que ya no se pierden"
+    "version": "0.2.25",
+    "versionCode": 37,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.25/RNG-Browser-Android-0.2.25.apk",
+    "sha256": "C98F400BED4C385B4C257DE47E472D27D4F9A50CFFB07BE22BF718BE71E86472",
+    "notes": "Desplegables, avisos, fechas y subida de archivos en las webs; las pestañas ya no se pierden al actualizar; icono nuevo y opción para elegir RNG como navegador predeterminado"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
