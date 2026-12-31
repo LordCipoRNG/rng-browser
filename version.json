@@ -6,11 +6,11 @@
     "notes": "Mantener pulsado Ctrl+R limpia la caché y recarga la página"
   },
   "android": {
-    "version": "0.2.25",
-    "versionCode": 37,
-    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.25/RNG-Browser-Android-0.2.25.apk",
-    "sha256": "C98F400BED4C385B4C257DE47E472D27D4F9A50CFFB07BE22BF718BE71E86472",
-    "notes": "Desplegables, avisos, fechas y subida de archivos en las webs; las pestañas ya no se pierden al actualizar; icono nuevo y opción para elegir RNG como navegador predeterminado"
+    "version": "0.2.26",
+    "versionCode": 38,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.26/RNG-Browser-Android-0.2.26.apk",
+    "sha256": "84805A3AF49708760B951040771AFB81B7158634B56E815E5B2C25C972987037",
+    "notes": "El aviso de vídeo no compatible solo sale si el Reproductor puede abrirlo"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
