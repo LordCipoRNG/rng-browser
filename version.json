@@ -6,11 +6,11 @@
     "notes": "Mantener pulsado Ctrl+R limpia la caché y recarga la página"
   },
   "android": {
-    "version": "0.2.26",
-    "versionCode": 38,
-    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.26/RNG-Browser-Android-0.2.26.apk",
-    "sha256": "84805A3AF49708760B951040771AFB81B7158634B56E815E5B2C25C972987037",
-    "notes": "El aviso de vídeo no compatible solo sale si el Reproductor puede abrirlo"
+    "version": "0.2.27",
+    "versionCode": 39,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.27/RNG-Browser-Android-0.2.27.apk",
+    "sha256": "D28FD5E627BA20395C305B6FA5D3FA432C612E39F31B687B611780F88AA4624A",
+    "notes": "Si una web de vídeo rechaza la VPN, sale un aviso con un botón para pausarla"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"
