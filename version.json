@@ -6,11 +6,11 @@
     "notes": "Mantener pulsado Ctrl+R limpia la caché y recarga la página"
   },
   "android": {
-    "version": "0.2.27",
-    "versionCode": 39,
-    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.27/RNG-Browser-Android-0.2.27.apk",
-    "sha256": "D28FD5E627BA20395C305B6FA5D3FA432C612E39F31B687B611780F88AA4624A",
-    "notes": "Si una web de vídeo rechaza la VPN, sale un aviso con un botón para pausarla"
+    "version": "0.2.28",
+    "versionCode": 40,
+    "url": "https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.28/RNG-Browser-Android-0.2.28.apk",
+    "sha256": "EB92DC581F10354B9CB2822E1347EB2692865CC90267FC0BBDFDD5EB86396442",
+    "notes": "Modo oscuro en más webs, también en las que solo lo activan con su propio botón o una cookie"
   },
   "feed": "https://raw.githubusercontent.com/LordCipoRNG/rng-browser/main/novedades.xml",
   "soporte": "https://rng-soporte.samucampillo14.workers.dev"

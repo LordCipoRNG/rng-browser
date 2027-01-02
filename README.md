@@ -10,7 +10,7 @@ Navegador privado con VPN integrada, contenedores, protección anti-rastreo y mo
 SHA-256: `2B450EC6ACE170C90399E8E15D954E43ABA299B20AEE996A340B776AE2003A5B`
 
 ## Android 8 o superior (64 bits)
-**[Descargar RNG Browser 0.2.27 para Android](https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.27/RNG-Browser-Android-0.2.27.apk)**
+**[Descargar RNG Browser 0.2.28 para Android](https://github.com/LordCipoRNG/rng-browser/releases/download/android-0.2.28/RNG-Browser-Android-0.2.28.apk)**
 
 Ábrelo desde el móvil; Android pedirá permiso para instalar apps de origen desconocido (acéptalo solo para esta instalación).
 
@@ -20,9 +20,10 @@ SHA-256: `2B450EC6ACE170C90399E8E15D954E43ABA299B20AEE996A340B776AE2003A5B`
 
 **También:** favoritos, historial, VPN gratis solo para el navegador, sonido en segundo plano, descargar vídeos, modo lectura, modo oscuro, escáner QR.
 
-SHA-256: `D28FD5E627BA20395C305B6FA5D3FA432C612E39F31B687B611780F88AA4624A`
+SHA-256: `EB92DC581F10354B9CB2822E1347EB2692865CC90267FC0BBDFDD5EB86396442`
 
 ## Novedades
+- **Android 0.2.28:** Modo oscuro en más webs, también en las que solo lo activan con su propio botón o una cookie.
 - **Android 0.2.27:** Si una web de vídeo rechaza la VPN, sale un aviso con un botón para pausarla.
 - **Android 0.2.26:** El aviso de vídeo no compatible solo sale si el Reproductor puede abrirlo.
 - **Android 0.2.25:** Desplegables, avisos, fechas y subida de archivos en las webs; las pestañas ya no se pierden al actualizar; icono nuevo y opción para elegir RNG como navegador predeterminado.
